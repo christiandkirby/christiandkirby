@@ -1,8 +1,6 @@
-![](https://komarev.com/ghpvc/?username=christiandkirby&color=red)
-
 # 💫 About Me:
 Hey, I'm Christian 👋🏾<br><br>🎓 CS + AI/ML @ Duke University<br><br>💻 Aspiring Software Engineer<br><br>🚗 Fascinated by autonomous vehicles and the future of transportation<br><br>🌱 Currently learning, building, and improving one project at a time<br><br>📚 Reader • ✍🏾 Poet • 🎵 Music lover
-
+![](https://komarev.com/ghpvc/?username=christiandkirby&color=red)
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/christian-kirby-0312b9210) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:christian.kirby2023@gmail.com) 
