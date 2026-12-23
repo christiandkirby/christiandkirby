@@ -1,4 +1,5 @@
-![Profile views](https://komarev.com/ghpvc/?username=raphmuk&label=Profile%20views&color=red)
+![Profile Views](https://komarev.com)
+
 # 💫 About Me:
 Hey, I'm Christian 👋🏾<br><br>🎓 CS + AI/ML @ Duke University<br><br>💻 Aspiring Software Engineer<br><br>🚗 Fascinated by autonomous vehicles and the future of transportation<br><br>🌱 Currently learning, building, and improving one project at a time<br><br>📚 Reader • ✍🏾 Poet • 🎵 Music lover
 
